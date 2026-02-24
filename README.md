@@ -5,7 +5,7 @@
 
 ## How to Run
 1. Ensure Flutter is installed
-2. Clone repo: `git clone https://github.com/yourusername/cinepass.git`
+2. Clone repo: `git clone https://github.com/allia-wase/AbsorbPointer_Widget.git`
 3. Run: `flutter run`
 
 ## Three AbsorbPointer Attributes Demonstrated
@@ -14,4 +14,4 @@
 - **child** → Simply whatever widget you're protecting - the movie card with its button and chips that shouldn't be tappable during booking
 
 ## Screenshot
-![CinePass Screenshot](assets/image/screenshot.png)
+![CinePass Screenshot](assets/image/image.png)
